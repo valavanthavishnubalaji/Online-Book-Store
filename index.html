@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="navbar">
+    <div class="logo">BookStore</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="records.html">Records</a></li>
+
+    </ul>
+    <span id="cart">Cart: <b id="cartCount">0</b></span>
+
+</nav>
+<section class="hero">
+    <h1>Welcome to Online Book Store</h1>
+    <p>Find your favorite books at the best price</p>
+    <button onclick="showMessage()">Explore Books</button>
+</section>
+<section class="books">
+    <h2>Featured Books</h2>
+
+    <div class="book-card">
+        <img src="download (1).jpg">
+        <h3>Java Programming</h3>
+        <p>₹499</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="book-card">
+        <img src="webdevelopment.jpg">
+        <h3>Web Development</h3>
+        <p>₹399</p>
+        <button onclick="addToCart()">Add to Cart</button>
+
+    </div>
+    <div class="book-card">
+    <img src="download (3).jpg">
+    <h3>English</h3>
+    <p>₹299</p>
+    <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    
+    <div class="book-card">
+    <img src="download (2).jpg">
+    <h3>C++</h3>
+    <p>₹599</p>
+    <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+
+
+</section>
+
+<script src="script.js"></script>
+<button id="topBtn" onclick="goTop()">↑</button>
+
+</body>
+</html>
